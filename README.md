@@ -15,4 +15,4 @@ discover suitable career paths based on their interests and skills.
 - Lovable AI
 - AI-assisted development
 - Design Thinking
-- https://preview--pathfinder-bot-hub.lovable.app/
+
