@@ -3,7 +3,7 @@
 
 An AI-powered career guidance platform that helps users 
 discover suitable career paths based on their interests and skills.
-
+🔗 Career Compass: https://github.com/Gautam-M567/CAREER-COMPASS
 🔗 Live Website: https://pathfinder-bot-hub.lovable.app/
 
 ## Features
