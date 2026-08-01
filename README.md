@@ -1,3 +1,4 @@
+![Career Compass](career-compass-cover.svg)
 # Career Compass 🧭
 
 An AI-powered career guidance platform that helps users 
