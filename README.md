@@ -3,7 +3,7 @@
 An AI-powered career guidance platform that helps users 
 discover suitable career paths based on their interests and skills.
 
-🔗 Live Website: https://preview--pathfinder-bot-hub.lovable.app/
+🔗 Live Website: https://pathfinder-bot-hub.lovable.app/
 
 ## Features
 - Personalised career recommendations
